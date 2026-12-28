@@ -1,5 +1,5 @@
 #!name = omniplay-fix
-#!desc = 修复 Rex 迅雷云播放模块的 omniplay 请求体 (UTF-8 展开还原), 本地取链用
+#!desc = 修复 Rex 迅雷云播放模块的 omniplay 请求体 (UTF-8 展开还原) + 相关域名直连分流
 #!author = dhicoc
 #!homepage = https://github.com/dhicoc/omniplay-fix
 
@@ -7,7 +7,11 @@
 DOMAIN,srv.ediosnye.com,DIRECT
 DOMAIN,omniplay-gateway.xunlei.com,DIRECT
 DOMAIN,xl.ediosnye.com,DIRECT
+DOMAIN,xl2.ediosnye.com,DIRECT
+DOMAIN-SUFFIX,ediosnye.com,DIRECT
 DOMAIN-SUFFIX,xunlei.com,DIRECT
+DOMAIN,images.weserv.nl,DIRECT
+DOMAIN,raw.githubusercontent.com,DIRECT
 
 [Script]
 http-request ^https://omniplay-gateway\.xunlei\.com/api/play_speedup script-path=https://raw.githubusercontent.com/dhicoc/omniplay-fix/main/omniplay-fix-loon.js,requires-body=true,binary-body-mode=true,timeout=10,tag=omniplay-fix
