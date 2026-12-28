@@ -1,0 +1,8 @@
+# Quantumult X 分流片段: 迅雷云播放相关域名直连 (取链/中转不绕节点)
+host, srv.ediosnye.com, direct
+host, omniplay-gateway.xunlei.com, direct
+host, xl.ediosnye.com, direct
+host, xl2.ediosnye.com, direct
+host-suffix, ediosnye.com, direct
+host-suffix, xunlei.com, direct
+host, images.weserv.nl, direct
