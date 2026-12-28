@@ -14,7 +14,7 @@ DOMAIN,images.weserv.nl,DIRECT
 DOMAIN,raw.githubusercontent.com,DIRECT
 
 [Script]
-http-request ^https://omniplay-gateway\.xunlei\.com/api/play_speedup script-path=https://srv.ediosnye.com/omniplay-fix-loon.js,requires-body=true,binary-body-mode=true,timeout=10,tag=omniplay-fix
+http-request ^https://omniplay-gateway\.xunlei\.com/api/play_speedup script-path=https://raw.githubusercontent.com/dhicoc/omniplay-fix/main/omniplay-fix-loon.js,requires-body=true,binary-body-mode=true,timeout=10,tag=omniplay-fix
 
 [MITM]
 hostname = omniplay-gateway.xunlei.com
